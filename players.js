@@ -2181,7 +2181,7 @@ const allPlayers = [
     "position": "D",
     "positionName": "Defender",
     "jersey": "15",
-    "age": 21,
+    "age": 22,
     "height": "5' 7\"",
     "citizenship": "USA",
     "birthPlace": "",
