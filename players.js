@@ -10206,7 +10206,7 @@ const allPlayers = [
     "position": "M",
     "positionName": "Midfielder",
     "jersey": "12",
-    "age": 30,
+    "age": 31,
     "height": "5' 7\"",
     "citizenship": "USA",
     "birthPlace": "",
