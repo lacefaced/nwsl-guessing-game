@@ -1306,7 +1306,7 @@ const allPlayers = [
     "position": "G",
     "positionName": "Goalkeeper",
     "jersey": "87",
-    "age": 27,
+    "age": 28,
     "height": "5' 9\"",
     "citizenship": "Japan",
     "birthPlace": "",
