@@ -10456,7 +10456,7 @@ const allPlayers = [
     "position": "F",
     "positionName": "Forward",
     "jersey": "19",
-    "age": 24,
+    "age": 25,
     "height": "5' 5\"",
     "citizenship": "Ivory Coast",
     "birthPlace": "",
